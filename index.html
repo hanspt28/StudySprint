@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f7fb"><title>StudySprint — Study smarter</title>
+<style>
+:root{--ink:#20243b;--muted:#687187;--primary:#5750cc;--primary-dark:#423bb1;--bg:#f5f6fa;--line:#e4e6ef;--lav:#eeedff;--white:#fff;--green:#19795c;--amber:#986115;--radius:18px;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:15px}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8c86ef;outline-offset:2px}button:disabled{opacity:.5;cursor:not-allowed}button{border:0;border-radius:10px;font-weight:650;padding:11px 15px;min-height:42px}.primary{background:var(--primary);color:white}.primary:hover{background:var(--primary-dark)}.secondary{background:#f3f2ff;color:#4841ad;border:1px solid #e3e0ff}.secondary:hover{background:#e9e6ff}.danger{color:#b32747;background:#fff0f2}.link{background:transparent;color:var(--primary);padding:5px 0;min-height:36px;white-space:nowrap}.shell{display:grid;grid-template-columns:228px minmax(0,1fr);min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;background:#fff;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:29px 18px;gap:35px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:21px;letter-spacing:-.7px}.brand small{display:block;font-size:9px;letter-spacing:1.4px;color:var(--muted);margin-top:2px}.logo{background:var(--primary);display:grid;place-items:center;color:white;width:40px;height:40px;border-radius:12px;font-size:28px}.sidebar nav{display:grid;gap:6px}.sidebar nav button{display:flex;align-items:center;gap:13px;text-align:left;background:transparent;color:#697087;font-weight:600}.sidebar nav button span{font-size:22px;width:24px;text-align:center;line-height:1}.sidebar nav button.active{background:var(--lav);color:var(--primary-dark)}.sidebar nav button:hover{background:#f5f4ff}.side-bottom{margin-top:auto;display:grid;gap:18px;font-size:12px;color:var(--muted)}.side-tip{padding:17px;background:#f7f6ff;border-radius:13px;color:#4d478b}.side-tip p{margin:6px 0 0;line-height:1.5}main{width:100%;max-width:1400px;margin:auto;padding:25px 34px 18px;min-width:0;align-self:start}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:24px}.eyebrow{font-size:11px;letter-spacing:1.4px;font-weight:750;color:var(--muted);text-transform:uppercase}.top h1{margin:4px 0 0;font-size:30px;letter-spacing:-1px}.page[hidden], [hidden]{display:none!important}.hero{position:relative;overflow:hidden;border-radius:22px;min-height:194px;background:linear-gradient(115deg,#4a43b6,#6455d4 65%,#8271e5);padding:25px 30px;color:white;display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.hero>div:first-child{z-index:1;max-width:75%}.light{color:#e4e1ff}.hero h2{font-size:36px;line-height:1.06;letter-spacing:-1.2px;margin:9px 0}.hero p{color:#eeedff;margin:10px 0 0;max-width:470px}.hero-art{position:absolute;right:25px;width:230px;height:180px;bottom:0;transform:rotate(-7deg)}.orbit{position:absolute;width:204px;height:204px;border:1px solid #a99ded;border-radius:50%;top:2px;right:0}.book{position:absolute;width:120px;height:30px;border-radius:7px;right:40px;bottom:30px;transform:rotate(-12deg);box-shadow:0 8px 10px #37318a44;border-right:12px solid #dcd8fa}.b1{background:#fbce79;bottom:27px}.b2{background:#e3e0ff;bottom:60px;right:55px;border-right-color:#b6acef}.b3{background:#b5e5cd;bottom:93px;right:28px;border-right-color:#75bc9e}.spark{position:absolute;color:#fff4c4;font-size:30px}.s1{top:10px;right:10px}.s2{top:10px;left:16px}.s3{bottom:8px;right:0;font-size:18px}.demo-banner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 16px;background:#fff;border:1px dashed #b9b3ef;border-radius:12px;margin-bottom:20px;color:var(--muted);font-size:13px}.demo-banner strong{color:var(--ink)}.section-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}.section-title h2{font-size:18px;margin:0}.muted{color:var(--muted);font-size:13px}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}.metric{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;min-width:0}.metric .metric-icon{display:inline-grid;place-items:center;border-radius:10px;background:var(--lav);width:32px;height:32px;color:var(--primary);font-size:18px;margin-bottom:8px}.metric span.label{display:block;font-size:12px;color:var(--muted);font-weight:600}.metric strong{display:block;font-size:26px;letter-spacing:-.8px;margin:5px 0;overflow-wrap:anywhere}.metric small{display:block;color:var(--muted);font-size:12px}.dashboard-grid,.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:20px;min-width:0;box-shadow:0 4px 16px #29285c04}.card h2{font-size:18px;letter-spacing:-.3px;margin:0 0 4px}.card p{color:var(--muted);margin:6px 0 15px;font-size:13px;line-height:1.55}.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:17px}.card-head p{margin:4px 0 0}.tag{font-size:11px;padding:5px 8px;background:var(--lav);color:#5148a7;border-radius:8px;white-space:nowrap;font-weight:650}.goal-value{font-size:34px;font-weight:800;letter-spacing:-1px}.goal-value small{font-weight:500;color:var(--muted);font-size:16px}.progress{height:13px;border-radius:10px;background:#eeeef5;overflow:hidden;margin:12px 0}.progress>span{display:block;height:100%;background:linear-gradient(90deg,#6459db,#8c7cf1);border-radius:10px}.goal-foot{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:13px}.good{color:var(--green)}.daily{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;align-items:end;height:122px}.day{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0;font-size:10px;color:var(--muted)}.day-track{height:78px;width:100%;max-width:36px;display:flex;align-items:flex-end;border-radius:6px;background:#f3f2f8;overflow:hidden}.day-track span{width:100%;border-radius:6px;background:#8175e0}.day:last-child .day-track span{background:#4f48c4}.day b{font-size:11px;color:var(--ink)}.chart-row{display:grid;grid-template-columns:minmax(72px,110px) minmax(40px,1fr) 64px;align-items:center;gap:10px;font-size:13px;margin:13px 0}.chart-row>span:first-child{overflow-wrap:anywhere}.bar-track{background:#f1f1f7;border-radius:8px;height:13px;overflow:hidden}.bar-track span{display:block;height:100%;border-radius:8px}.bar-value{text-align:right;color:var(--muted);font-size:12px}.coach{background:linear-gradient(150deg,#fff,#f7f5ff)}.coach select{max-width:110px;display:inline-block;margin-left:10px}.coach label{display:inline;font-size:13px}.recommend{margin-top:14px;padding:14px;background:#fff;border:1px solid #e8e4ff;border-radius:12px}.recommend h3{font-size:17px;margin:0 0 3px}.recommend p{margin:6px 0 10px}.plan-row{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:8px 0;font-size:13px}.alert{padding:12px;border-radius:11px;background:#fff7e9;border:1px solid #f6e7c9;margin-bottom:10px;color:#74490e;font-size:13px;line-height:1.5}.alert.info{background:#f3f2ff;border-color:#e6e2ff;color:#484191}.alert.ok{background:#eaf8f2;border-color:#d9eee4;color:#17634d}.trend-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.trend-row:last-child{border-bottom:0}.trend-row small{display:block;color:var(--muted);margin-top:3px}.recent{margin-top:16px}.session-row{display:grid;grid-template-columns:minmax(0,1.3fr) 100px 80px 90px auto;align-items:center;gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:13px}.session-row strong,.session-row small{overflow-wrap:anywhere;display:block}.session-row small{color:var(--muted);margin-top:3px}.subject-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}.row-actions{display:flex;gap:5px;justify-content:flex-end}.row-actions button{padding:7px 9px;font-size:12px;min-height:34px}.confidence{color:#5a50bc;font-weight:650}.empty{padding:24px 10px;text-align:center;color:var(--muted);font-size:13px;background:#f8f8fc;border-radius:12px}.filters{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr auto;align-items:end;gap:10px}.filters label{margin:0;min-width:0}.filters button{margin-bottom:1px}label{display:block;font-weight:650;font-size:13px;margin:10px 0}input,select{width:100%;min-width:0;border:1px solid #dcdfea;background:white;border-radius:9px;padding:10px;color:var(--ink);min-height:42px;margin-top:5px}fieldset{margin:12px 0;border:0;padding:0}legend{font-size:13px;font-weight:650}.rating{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.rating label{margin:5px 0;position:relative}.rating input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}.rating span{display:grid;place-items:center;border:1px solid var(--line);height:42px;border-radius:9px}.rating input:checked+span{background:var(--primary);color:white}.rating input:focus-visible+span{outline:3px solid #8c86ef}.rating-labels{display:flex;justify-content:space-between;color:var(--muted)}.button-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.dialog-head h2{font-size:21px;margin:0}.close{font-size:25px;background:#f1f1f7;padding:0 12px;color:var(--muted)}dialog{border:1px solid var(--line);border-radius:18px;padding:22px;width:min(460px,calc(100% - 24px));max-height:90vh;overflow:auto;color:var(--ink);box-shadow:0 20px 60px #17152d40}dialog::backdrop{background:#17152d80}.error{font-size:13px;color:#b32747;margin:6px 0}.error:empty{display:none}.focus-card{text-align:center}.focus-card label{text-align:left}.presets{display:flex;gap:8px;align-items:center}.presets input{max-width:92px;margin:0}.timer-ring{margin:25px auto;display:grid;place-items:center;border-radius:50%;width:220px;height:220px;background:conic-gradient(var(--primary) var(--angle,0%),#ecebf7 0)}.timer-ring>div{background:white;width:195px;height:195px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column}.timer-ring strong{font-size:43px;letter-spacing:-2px;font-variant-numeric:tabular-nums}.timer-ring small{color:var(--muted)}.focus-card .button-row{justify-content:center;margin-bottom:10px}.callout{background:var(--lav);padding:14px;border-radius:10px;color:#4c468f;font-size:14px;line-height:1.5}.exam-row{display:flex;gap:12px;align-items:center;border-top:1px solid var(--line);padding:14px 0}.exam-row .grow{flex:1;min-width:0;overflow-wrap:anywhere}.exam-row small{display:block;color:var(--muted)}.inline-form{display:flex;align-items:end;gap:10px}.inline-form label{margin:0}.grow{flex:1;min-width:0}.subject-pill{display:inline-flex;background:var(--lav);padding:6px 10px;border-radius:9px;margin:8px 5px 0 0;font-size:13px;overflow-wrap:anywhere;max-width:100%}#settings>.card{margin-top:16px}#notice:not(:empty){background:#eaf8f2;color:#17634d;border:1px solid #d9eee4;padding:10px 14px;border-radius:10px;margin-bottom:12px;font-size:13px}footer{text-align:center;color:var(--muted);font-size:11px;margin-top:24px}
+@media(max-width:1050px){.shell{grid-template-columns:190px minmax(0,1fr)}.sidebar{padding:24px 12px}main{padding:24px 22px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.session-row{grid-template-columns:minmax(0,1fr) 82px 64px auto}.session-row .session-date{grid-column:1;grid-row:2}.session-row .row-actions{grid-column:4;grid-row:1/3}}
+@media(max-width:760px){.shell{display:block}.sidebar{position:fixed;z-index:5;top:auto;bottom:0;left:0;right:0;height:auto;padding:5px 4px max(5px,env(safe-area-inset-bottom));border:0;border-top:1px solid var(--line);gap:0}.brand,.side-bottom{display:none}.sidebar nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px}.sidebar nav button{flex-direction:column;justify-content:center;gap:3px;padding:6px 2px;font-size:10px;min-height:54px;text-align:center}.sidebar nav button span{font-size:20px}.sidebar nav button.active{border-radius:9px}main{padding:18px 14px 92px}.top{margin-bottom:15px}.top h1{font-size:25px}.top .primary{font-size:13px;padding:10px}.hero{min-height:182px;padding:21px 17px}.hero h2{font-size:29px}.hero p{font-size:13px}.hero-art{opacity:.45;right:-55px;transform:scale(.75) rotate(-7deg);transform-origin:bottom right}.hero>div:first-child{max-width:90%}.dashboard-grid,.two-col{grid-template-columns:1fr}.metrics{gap:9px}.metric{padding:12px}.metric strong{font-size:23px}.card{padding:16px}.demo-banner{flex-wrap:wrap;gap:8px}.section-title{align-items:flex-start}.section-title .muted{text-align:right;font-size:11px}.session-row{grid-template-columns:minmax(0,1fr) 60px auto;gap:7px}.session-row .session-date{grid-column:1;grid-row:2}.session-row .confidence{grid-column:2;grid-row:2}.session-row .row-actions{grid-column:3;grid-row:1/3;flex-direction:column}.exam-row{flex-wrap:wrap}.exam-row .row-actions{margin-left:auto}.card-head{gap:7px}.card-head .primary,.card-head .secondary{font-size:12px;padding:8px}.filters input,.filters select{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){button{transition:background .15s}.progress>span{transition:width .25s}}
+
+/* Revision Loop + welcome-back reminders */
+.welcome-back{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#f1efff;border:1px solid #dcd6ff;border-radius:15px;padding:16px 18px;margin-bottom:16px;color:#38317f}
+.welcome-back strong{font-size:17px}.welcome-back p{font-size:13px;line-height:1.45;margin:5px 0}.welcome-back .close{background:transparent;color:#5148a7}.welcome-back .button-row{flex-shrink:0}
+.loop-card{background:linear-gradient(145deg,#fff,#f8fbfa)}.loop-summary{display:flex;gap:10px;margin-bottom:14px}.loop-stat{background:#edf7f3;border-radius:11px;padding:10px;flex:1;min-width:0}.loop-stat b{display:block;font-size:23px;color:#19795c}.loop-stat small{color:#527467;font-size:11px}.loop-row{padding:12px 0;border-top:1px solid var(--line);display:grid;gap:7px}.loop-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.loop-topic{font-size:14px;font-weight:750;overflow-wrap:anywhere}.loop-topic small{display:block;color:var(--muted);font-weight:500;font-size:12px}.loop-status{border-radius:8px;padding:4px 8px;font-weight:650;font-size:11px;white-space:nowrap;background:#edf7f3;color:#19795c}.loop-status.due{background:#fff0d6;color:#875108}.loop-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:12px}.loop-foot button{min-height:36px;font-size:12px;padding:7px 10px}.loop-note{font-size:11px!important;margin-bottom:0!important}.sound-setting{display:flex;align-items:center;gap:10px}.sound-setting input{width:20px;height:20px;min-height:0;margin:0;accent-color:var(--primary)}.coach-topic{font-size:13px!important;color:#484191!important;font-weight:650}
+@media(max-width:760px){.welcome-back{align-items:flex-start;flex-direction:column;padding:13px}.welcome-back .button-row{flex-shrink:1;gap:6px}.welcome-back .button-row button{font-size:12px;padding:8px 10px}.loop-summary{gap:6px}.loop-stat{padding:8px}.loop-stat b{font-size:20px}}
+
+/* Final standalone design polish */
+:root{--ink:#17243c;--muted:#647187;--primary:#5145cd;--primary-dark:#3c32a6;--bg:#f4f6fb;--line:#e2e7f0;--lav:#eeecff;--radius:19px;--green:#148064;--amber:#985919}
+body{background:radial-gradient(ellipse at 100% 0%,#eae9fc 0%,transparent 27%),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.shell{grid-template-columns:224px minmax(0,1fr)}
+.sidebar{background:#18243b;border:0;color:#fff;padding:29px 17px;gap:42px}
+.brand{color:#fff;font-size:21px;letter-spacing:-.8px}.brand small{color:#a5b3d0;letter-spacing:1.6px}.logo{background:#baf1d6;color:#18243b;font-weight:900;border-radius:13px}
+.sidebar nav button{color:#bdc9de;font-weight:550;border-radius:11px;min-height:46px}.sidebar nav button.active{background:#364364;color:#fff;box-shadow:inset 3px 0 #baf1d6}.sidebar nav button:hover{background:#293652;color:#fff}
+.side-tip{background:#263650;color:#f4f7ff;border:1px solid #3a4965}.side-tip p{color:#b6c4db}.side-bottom{color:#a5b3d0}
+main{max-width:1420px;padding:30px 35px 20px}.top{margin-bottom:23px}.top h1{font-size:31px;font-weight:790;letter-spacing:-1.2px}
+.eyebrow{font-size:10.5px;letter-spacing:1.25px}.primary{background:var(--primary);box-shadow:0 3px 8px #5145cd22}.primary:hover{background:var(--primary-dark)}
+.hero{background:linear-gradient(105deg,#242650 0%,#3b347b 59%,#6a5cc8 100%);min-height:208px;border:1px solid #383778;border-radius:22px;box-shadow:0 8px 22px #33336b15;padding:27px 33px;margin-bottom:20px}
+.hero h2{font-size:40px;line-height:1.06;letter-spacing:-1.6px}.hero .light{color:#baf1d6}.hero p{font-size:14px;line-height:1.5;color:#e3e4f7}.hero-art{right:43px;scale:1.08}.orbit{border-color:#b6abf055}.b1{background:#baf1d6;border-right-color:#6dd4ab}.b2{background:#e1dafa}.b3{background:#f6ce8b;border-right-color:#d2a25a}.spark{color:#c1f5df}
+.demo-banner{border:1px solid #d6d2f3;background:linear-gradient(100deg,#f9f8ff,#ffffff);padding:13px 17px}.demo-banner button{background:#5145cd;color:#fff;border:0;white-space:nowrap}
+.section-title{margin-top:5px}.section-title h2{font-size:19px;letter-spacing:-.4px}.metrics{gap:13px}.metric{padding:17px;border-radius:18px;box-shadow:0 4px 12px #293a5306}.metric:nth-child(2) .metric-icon{background:#e8f7ef;color:#148064}.metric:nth-child(3) .metric-icon{background:#fff0d9;color:#985919}.metric:nth-child(4) .metric-icon{background:#e8f1ff;color:#3a71c2}.metric strong{font-size:29px;letter-spacing:-1.1px}.metric small{line-height:1.4}.metric .label{letter-spacing:.1px}
+.card{border-radius:19px;padding:22px;box-shadow:0 5px 19px #283c5b08}.card-head h2{font-size:19px;font-weight:750}.card-head p{line-height:1.45}.card-head .tag{font-size:10px}.tag{background:#efedff;color:#4e43b0}
+.dashboard-grid{grid-template-columns:1fr 1fr;align-items:start;gap:15px}.coach{border-color:#d9d5f6;background:linear-gradient(135deg,#fff 25%,#f4f2ff 100%)}.coach .recommend{border-color:#e3dffb;box-shadow:0 2px 8px #5946b308}.recommend h3{color:#382f89}.recommend .secondary{width:100%;margin-top:7px;background:#5145cd;color:#fff;border:0}.coach-topic{color:#5145cd!important}
+.loop-card{border-color:#d1e8db;background:linear-gradient(135deg,#ffffff 35%,#f4fcf8)}.loop-card .tag{background:#dff7eb;color:#18684f}.loop-stat{background:#e5f7ef}.loop-summary .loop-stat:first-child{background:#fff3e2}.loop-summary .loop-stat:first-child b,.loop-summary .loop-stat:first-child small{color:#986115}
+.goal-value{font-size:38px;font-weight:800}.progress>span{background:linear-gradient(90deg,#5145cd,#8273ed)}.progress{height:14px}.day-track span{background:#9588e7}.day:last-child .day-track span{background:#5145cd}.bar-track{height:14px}
+.empty{background:#f7f8fc;line-height:1.5}.alert{border-radius:11px}.welcome-back{background:#eaf7f0;border-color:#c7e7d8;color:#18563f}.welcome-back .primary{background:#167655}.welcome-back p{color:#295f4f}.timer-ring{width:245px;height:245px}.timer-ring>div{width:218px;height:218px}.timer-ring strong{font-size:49px}.page{scroll-margin-top:16px}
+.mobile-brand{display:none}.sample-status{display:flex;align-items:center;gap:9px;background:#f0f8f4;border:1px solid #d8ebe0;border-radius:10px;padding:9px 12px;margin:0 0 16px;font-size:12px;color:#22694e}.sample-status button{min-height:32px;padding:6px 9px;margin-left:auto;background:transparent;color:#22694e}
+dialog{border:1px solid #dce2f1;border-radius:21px;padding:24px}.dialog-head h2{font-weight:750}.rating span{border-radius:10px}
+@media(max-width:1050px){.shell{grid-template-columns:190px minmax(0,1fr)}.sidebar{padding:23px 12px}main{padding:24px 20px}.metric strong{font-size:25px}}
+@media(max-width:760px){.shell{display:block}.sidebar{background:#fff;border-top:1px solid #dce1ed;padding:5px 5px max(7px,env(safe-area-inset-bottom));box-shadow:0 -6px 24px #25304c0c}.sidebar nav button{font-size:10px;color:#647187;min-height:54px;border-radius:10px}.sidebar nav button.active{background:#eeecff;color:#5145cd;box-shadow:none}.sidebar nav button:hover{background:#f3f1ff;color:#5145cd}main{padding:17px 13px 91px}.mobile-brand{display:inline-flex;align-items:center;gap:5px;color:#5145cd;font-weight:780;font-size:13px;margin-bottom:4px}.mobile-brand span{display:grid;place-items:center;background:#5145cd;color:#fff;border-radius:5px;width:19px;height:19px}.top h1{font-size:25px;margin-top:4px}.top .eyebrow{font-size:10px}.hero{min-height:174px;padding:20px 17px;border-radius:19px}.hero h2{font-size:29px;letter-spacing:-.8px}.hero p{font-size:13px}.hero-art{scale:1;right:-60px}.hero>div:first-child{max-width:90%}.metrics{gap:9px}.metric{padding:12px}.metric strong{font-size:23px}.metric .label{font-size:11px}.metric small{font-size:11px}.section-title h2{font-size:17px}.dashboard-grid{grid-template-columns:1fr;gap:12px}.card{padding:17px}.card-head h2{font-size:17px}.timer-ring{width:220px;height:220px}.timer-ring>div{width:194px;height:194px}.timer-ring strong{font-size:43px}.sample-status{flex-wrap:wrap}.demo-banner button{width:100%}input,select{font-size:16px}.coach select,.filters input,.filters select{font-size:16px}.session-row .row-actions button{min-height:40px}.loop-foot button{min-height:40px}.top .primary{white-space:nowrap}}
+@media(max-width:360px){main{padding-left:10px;padding-right:10px}.metric strong{font-size:21px}.top h1{font-size:23px}.hero h2{font-size:26px}.card{padding:13px}.card-head .tag{white-space:normal;text-align:right}.row-actions button{padding:6px 8px}.timer-ring{width:205px;height:205px}.timer-ring>div{width:181px;height:181px}}
+
+</style>
+
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+<a class="brand" href="#dashboard"><span class="logo">↗</span><span>StudySprint<small>YOUR STUDY SPACE</small></span></a>
+<nav aria-label="Main navigation">
+<button data-page="dashboard" class="active"><span>◫</span> Overview</button>
+<button data-page="history"><span>☷</span> Study log</button>
+<button data-page="focus"><span>◷</span> Focus timer</button>
+<button data-page="exams"><span>▣</span> Exams</button>
+<button data-page="settings"><span>⚙</span> Settings</button>
+</nav>
+<div class="side-bottom"><div class="side-tip"><strong>Make every session count.</strong><p>Track your time. Build confidence. Find your next step.</p></div><small>Private by design · No account</small></div>
+</aside>
+<main>
+<header class="top"><div><div class="mobile-brand"><span>↗</span> StudySprint</div><span class="eyebrow" id="todayLabel"></span><h1 id="pageTitle">Overview</h1></div><button class="primary" id="addSession">＋ <span>Log session</span></button></header>
+<div id="notice" role="status" aria-live="polite"></div>
+<aside class="welcome-back" id="returnBanner" hidden role="status" aria-live="polite">
+<div><strong id="returnTitle">Welcome back!</strong><p id="returnMessage"></p></div>
+<div class="button-row"><button class="secondary" id="returnSound">♪ Play chime</button><button class="primary" id="resumeStudy">Restart with a small step</button><button class="close" id="dismissReturn" aria-label="Dismiss return reminder">×</button></div></aside>
+<section id="dashboard" class="page">
+<div class="hero"><div><span class="eyebrow light">STUDY WITH PURPOSE</span><h2>Study smarter,<br>not just longer.</h2><p>See where your time goes. Know what to revise next.</p></div><div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="book b1"></div><div class="book b2"></div><div class="book b3"></div><div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">✦</div></div></div>
+<div id="demoBanner" class="demo-banner"><span><strong>Just getting started?</strong> Explore with fictional study sessions or log your own.</span><button id="loadDemo" class="secondary">Try sample data</button></div>
+<div class="sample-status" id="sampleStatus" hidden><span>Exploring fictional sample data</span><button id="exitSample">Start fresh →</button></div><div class="section-title"><h2>Last 7 days</h2><span id="weekRange" class="muted"></span></div>
+<div class="metrics" id="metrics"></div>
+<div class="dashboard-grid">
+<article class="card"><div class="card-head"><div><h2>Weekly goal</h2><p>Rolling 7 days, including today</p></div><button class="link" id="editGoal">Edit goal</button></div><div id="goalProgress"></div></article>
+<article class="card coach"><div class="card-head"><div><h2>✦ Smart study coach</h2><p>Your next best study session</p></div><span class="tag">Adaptive rules</span></div><label for="coachMinutes">Time available (min)</label><select id="coachMinutes"><option>15</option><option>30</option><option selected>45</option><option>60</option><option>90</option></select><div id="coachPlan"></div></article>
+<article class="card loop-card"><div class="card-head"><div><h2>↻ Revision Loop</h2><p>Revisit topics at the right time and see your confidence change.</p></div><span class="tag">Adaptive revision</span></div><div class="loop-summary" id="loopSummary"></div><div id="revisionLoops"></div><p class="loop-note">Next review: confidence 1–2 → 1 day, 3 → 3 days, 4 → 5 days, 5 → 7 days. A new log updates your checkpoint.</p></article>
+<article class="card"><div class="card-head"><div><h2>Study activity</h2><p>Daily minutes · last 7 days</p></div><span class="tag">Consistency</span></div><div id="activity"></div></article>
+<article class="card"><div class="card-head"><div><h2>Time by subject</h2><p>Where your study time went this week</p></div></div><div id="subjectChart"></div></article>
+<article class="card"><div class="card-head"><div><h2>Smart reminders</h2><p>Updates automatically as you log sessions</p></div></div><div id="alerts"></div></article>
+<article class="card"><div class="card-head"><div><h2>Confidence trends</h2><p>Average confidence this week vs. previous 7 days</p></div></div><div id="trends"></div></article>
+</div>
+<article class="card recent"><div class="card-head"><div><h2>Recent sessions</h2><p>Every small step counts</p></div><button class="link" data-go="history">View history →</button></div><div id="recent"></div></article>
+</section>
+<section id="history" class="page" hidden>
+<article class="card"><div class="card-head"><div><h2>Saved sessions</h2><p>Search, filter, edit or remove any session.</p></div><button class="secondary" data-add>＋ Log session</button></div>
+<div class="filters"><label>Search<input id="search" type="search" placeholder="Find a subject or topic"></label><label>Subject<select id="filterSubject"></select></label><label>From<input id="fromDate" type="date"></label><label>To<input id="toDate" type="date"></label><button id="clearFilters" class="secondary">Clear</button></div><p id="filterStatus" class="muted" aria-live="polite"></p><div id="historyList"></div></article>
+</section>
+<section id="focus" class="page" hidden><div class="two-col"><article class="card focus-card"><span class="tag">FOCUS MODE</span><h2>One task at a time.</h2><label for="timerSubject">Subject</label><select id="timerSubject"></select><label for="timerTopic">Topic (optional)</label><input id="timerTopic" maxlength="100" placeholder="e.g. Structure of the Atom"><label for="timerMinutes">Duration (minutes)</label><div class="presets"><button data-preset="25" class="secondary">25 min</button><button data-preset="50" class="secondary">50 min</button><input id="timerMinutes" type="number" min="1" max="180" step="1" value="25" aria-label="Custom minutes"></div><div class="timer-ring" id="timerRing"><div><strong id="timerDisplay">25:00</strong><small id="timerStatus">Ready to focus</small></div></div><div class="button-row"><button class="primary" id="startTimer">Start</button><button class="secondary" id="resetTimer">Reset</button></div><button class="secondary" id="logTimer" hidden>Log completed session</button></article><article class="card"><h2>Make focus time count</h2><p>Choose one subject, set a duration, and start. Pause whenever you need a break. When the timer finishes, log the session and select your confidence.</p><div class="callout">The timer uses a timestamp, so it keeps accurate time even when this tab is in the background. Your completed session is not added until you confirm it.</div></article></div></section>
+<section id="exams" class="page" hidden><article class="card"><div class="card-head"><div><h2>Exam countdown</h2><p>Upcoming exams help your coach prioritise revision.</p></div><button id="addExam" class="primary">＋ Add exam</button></div><div id="examList"></div></article></section>
+<section id="settings" class="page" hidden><div class="two-col"><article class="card"><h2>Weekly target</h2><p>Choose a sustainable study-hours goal for any rolling 7-day period.</p><form id="goalForm"><label>Hours per week<input id="goalInput" type="number" min="0.5" max="168" step="0.5" required></label><button class="primary">Save goal</button></form></article><article class="card"><h2>My subjects</h2><p>Add your own subjects to track.</p><form id="subjectForm" class="inline-form"><label class="grow">Subject name<input id="newSubject" maxlength="40" required placeholder="e.g. Computer Science"></label><button class="primary">Add</button></form><div id="subjectList"></div></article></div><article class="card"><h2>Return reminders</h2><p>After 48 hours away, a friendly welcome-back message appears the next time you open StudySprint. No sign-in needed.</p><label class="sound-setting"><input id="soundEnabled" type="checkbox"> Enable optional reminder chime</label><button id="testSound" class="secondary">Test chime</button> <button id="demoReturn" class="secondary">Preview 3-day return alert</button><p class="muted">Browsers may require a tap before sound can play. This only works while the app is open.</p></article><article class="card"><h2>Data and privacy</h2><p>Everything is stored in this browser. Data does not sync across devices. Clearing browser storage removes it.</p><div class="button-row"><button id="settingsDemo" class="secondary">Load sample data</button><button id="clearAll" class="danger">Reset all data</button></div></article></section>
+<footer>StudySprint · Built for students · Your data stays in your browser.</footer>
+</main></div>
+<dialog id="sessionDialog"><form id="sessionForm"><div class="dialog-head"><h2 id="sessionHeading">Log a study session</h2><button type="button" class="close" data-close="sessionDialog" aria-label="Close">×</button></div>
+<label>Date<input name="date" type="date" required></label><label>Subject<select name="subject" required></select></label><label>Topic (optional)<input name="topic" maxlength="100" placeholder="e.g. Algebra"></label><label>Minutes studied<input name="minutes" type="number" min="1" max="1440" step="1" required placeholder="45"></label><fieldset><legend>How confident do you feel?</legend><div class="rating" id="rating"><label><input type="radio" name="confidence" value="1" required><span>1</span></label><label><input type="radio" name="confidence" value="2"><span>2</span></label><label><input type="radio" name="confidence" value="3"><span>3</span></label><label><input type="radio" name="confidence" value="4"><span>4</span></label><label><input type="radio" name="confidence" value="5"><span>5</span></label></div><div class="rating-labels"><small>Need practice</small><small>Very confident</small></div><p id="ratingMeaning" class="muted" aria-live="polite">Choose a confidence level from 1–5.</p></fieldset><p class="error" id="sessionError" role="alert"></p><div class="button-row"><button type="button" data-close="sessionDialog" class="secondary">Cancel</button><button class="primary" type="submit">Save session</button></div></form></dialog>
+<dialog id="examDialog"><form id="examForm"><div class="dialog-head"><h2 id="examHeading">Add exam</h2><button type="button" class="close" data-close="examDialog" aria-label="Close">×</button></div><label>Subject<select name="subject" required></select></label><label>Exam date<input name="date" type="date" required></label><label>Exam name (optional)<input name="name" maxlength="80" placeholder="e.g. Prefinals"></label><p id="examError" class="error" role="alert"></p><div class="button-row"><button type="button" class="secondary" data-close="examDialog">Cancel</button><button class="primary">Save exam</button></div></form></dialog>
+<script>
+// Pure study calculations. No DOM or storage dependencies; also used by tests.
+(function (root) {
+  const SUBJECTS = ['Maths', 'Science', 'English', 'Social Science', 'Hindi'];
+  const DAY = 86400000;
+  // Use calendar dates, not elapsed 24-hour periods (works across DST).
+  function today() {
+    const d = new Date();
+    return [d.getFullYear(), String(d.getMonth()+1).padStart(2,'0'), String(d.getDate()).padStart(2,'0')].join('-');
+  }
+  function validDate(s) {
+    if (typeof s !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(s) || s < '1900-01-01') return false;
+    const d = new Date(s+'T00:00:00Z');
+    return !isNaN(d) && d.toISOString().slice(0,10) === s;
+  }
+  function shift(s, days) { return new Date(Date.parse(s+'T00:00:00Z')+days*DAY).toISOString().slice(0,10); }
+  function daysBetween(a,b) { return Math.round((Date.parse(b+'T00:00:00Z')-Date.parse(a+'T00:00:00Z'))/DAY); }
+  function validateSession(x, subjects, now=today()) {
+    if (!validDate(x.date) || x.date>now) return 'Choose a real date on or before today.';
+    if (!subjects.includes(x.subject)) return 'Choose a subject.';
+    if (!Number.isInteger(x.minutes) || x.minutes<1 || x.minutes>1440) return 'Enter whole minutes between 1 and 1440.';
+    if (!Number.isInteger(x.confidence) || x.confidence<1 || x.confidence>5) return 'Choose confidence from 1 to 5.';
+    return '';
+  }
+  function sorted(sessions) {return [...sessions].sort((a,b)=>b.date.localeCompare(a.date)||(b.created||0)-(a.created||0));}
+  function range(sessions, start, end) {return sessions.filter(x=>x.date>=start && x.date<=end);}
+  function sum(sessions) {return sessions.reduce((s,x)=>s+x.minutes,0);}
+  function mean(sessions) {return sessions.length?sessions.reduce((s,x)=>s+x.confidence,0)/sessions.length:null;}
+  function fmt(minutes) {const h=Math.floor(minutes/60),m=minutes%60;return h?(m?h+'h '+m+'m':h+'h'):m+'m';}
+  function words(minutes) {const h=Math.floor(minutes/60),m=minutes%60;return [h?h+' hour'+(h===1?'':'s'):'',m?m+' minute'+(m===1?'':'s'):''].filter(Boolean).join(' and ')||'0 minutes';}
+  function stats(state, now=today()) {
+    const start=shift(now,-6), weekly=range(state.sessions,start,now), prior=range(state.sessions,shift(now,-13),shift(now,-7));
+    const total=sum(weekly), target=state.goal*60;
+    const subjects=state.subjects.map(name=>{
+      const all=sorted(state.sessions.filter(x=>x.subject===name && x.date<=now));
+      const current=weekly.filter(x=>x.subject===name);
+      const previous=prior.filter(x=>x.subject===name);
+      return {name,minutes:sum(current),average:mean(current),previous:mean(previous),lowest:all.length?Math.min(...all.map(x=>x.confidence)):null,latest:all[0]||null,days:all.length?daysBetween(all[0].date,now):null};
+    });
+    const weakest=[...subjects].filter(s=>s.lowest!==null).sort((a,b)=>a.lowest-b.lowest || a.name.localeCompare(b.name))[0]||null;
+    const dates=new Set(state.sessions.filter(x=>x.date<=now).map(x=>x.date));
+    let streak=0, cursor=dates.has(now)?now:shift(now,-1);
+    while(dates.has(cursor)){streak++;cursor=shift(cursor,-1);}
+    const daily=Array.from({length:7},(_,i)=>{const date=shift(start,i);return {date,minutes:sum(weekly.filter(x=>x.date===date))};});
+    return {start,now,weekly,total,target,remaining:Math.max(0,target-total),percent:Math.round(total/target*100),subjects,weakest,streak,daily};
+  }
+  function reminders(s) {
+    const alerts=[{kind:s.remaining?'info':'ok',text:s.remaining?'You’re '+words(s.remaining)+' short of this week’s target.':'Weekly goal achieved! Take a moment to celebrate.'}];
+    const neglected=s.subjects.filter(x=>x.days!==null&&x.days>=3).sort((a,b)=>b.days-a.days);
+    neglected.forEach(x=>alerts.push({kind:'warn',text:'You haven’t studied '+x.name+' for '+x.days+' days. Time to revise it!'}));
+    if(!neglected.length) alerts.push({kind:'ok',text:s.subjects.some(x=>x.latest)?'No logged subjects have been inactive for 3 days or more.':'Log your first session to start receiving revision reminders.'});
+    const unlogged=s.subjects.filter(x=>!x.latest);
+    if(unlogged.length&&s.subjects.some(x=>x.latest)) alerts.push({kind:'info',text:'No study sessions yet for '+unlogged.map(x=>x.name).join(', ')+'.'});
+    if(s.weakest&&s.weakest.lowest<=2) alerts.push({kind:'warn',text:s.weakest.name+' has a recorded confidence of '+s.weakest.lowest+'/5. Try reviewing the basics.'});
+    return alerts;
+  }
+  // Revision Loop: derive one checkpoint per subject + named topic from saved logs.
+  // A self-reported low rating means a shorter interval; it is not a measured memory score.
+  function revisionLoops(state, now=today()) {
+    const groups=new Map();
+    for(const session of sorted(state.sessions.filter(x=>x.date<=now && x.topic?.trim()))){
+      const topic=session.topic.trim().replace(/\s+/g,' ');
+      const key=JSON.stringify([session.subject,topic.toLowerCase()]);
+      if(!groups.has(key))groups.set(key,[]);
+      groups.get(key).push({...session,topic});
+    }
+    return [...groups.values()].map(logs=>{
+      const latest=logs[0], previous=logs[1]||null;
+      const interval=[1,1,3,5,7][latest.confidence-1];
+      const next=shift(latest.date,interval);
+      const overdue=daysBetween(next,now);
+      return {id:latest.id,subject:latest.subject,topic:latest.topic,confidence:latest.confidence,
+        previous:previous?.confidence??null,change:previous?latest.confidence-previous.confidence:null,
+        attempts:logs.length,last:latest.date,next,interval,overdue,due:overdue>=0};
+    }).sort((a,b)=>Number(b.due)-Number(a.due)||a.confidence-b.confidence||b.overdue-a.overdue||a.topic.localeCompare(b.topic));
+  }
+  // Full days genuinely elapsed away from the site, not just dates crossed.
+  function awayDays(lastSeen, now=Date.now()) {
+    return Number.isFinite(lastSeen)&&lastSeen>0&&lastSeen<=now?Math.floor((now-lastSeen)/DAY):0;
+  }
+  function recommend(state,s,minutes) {
+    // Priority: confidence, inactivity, exam urgency and due topic checkpoints.
+    const loops=revisionLoops(state,s.now);
+    const candidates=s.subjects.map(x=>{
+      const exam=state.exams.filter(e=>e.subject===x.name&&e.date>=s.now).sort((a,b)=>a.date.localeCompare(b.date))[0];
+      const countdown=exam?daysBetween(s.now,exam.date):null;
+      const conf=x.latest?x.latest.confidence:3;
+      const checkpoint=loops.find(l=>l.subject===x.name&&l.due)||null;
+      const score=(5-conf)*2+Math.min(x.days??4,7)+(countdown!==null?Math.max(0,8-countdown):0)+(checkpoint?4+(5-checkpoint.confidence):0);
+      return {...x,conf,countdown,score,checkpoint};
+    }).sort((a,b)=>b.score-a.score||a.minutes-b.minutes||a.name.localeCompare(b.name));
+    const top=candidates[0];if(!top)return null;
+    const reasons=[top.latest?'latest subject confidence '+top.conf+'/5':'no sessions logged',top.days!==null?'last studied '+(top.days===0?'today':top.days+' day'+(top.days===1?'':'s')+' ago'):null,top.countdown!==null?'exam '+(top.countdown===0?'today':'in '+top.countdown+' day'+(top.countdown===1?'':'s')):null,top.checkpoint?'topic checkpoint '+(top.checkpoint.overdue?'overdue':'due today'):null].filter(Boolean);
+    const topic=top.checkpoint?.topic||top.latest?.topic||'';
+    const recall=Math.max(1,Math.floor(minutes*.2)), practice=Math.floor(minutes*.4);
+    const review=minutes-recall-practice;
+    return {subject:top.name,topic,reasons:reasons.join(' · '),tasks:[['Recall without notes',recall],['Review gaps & key concepts',review],['Practise and re-rate confidence',practice]]};
+  }
+  function newState(){return {version:1,subjects:[...SUBJECTS],sessions:[],goal:10,exams:[]};}
+  function demo(now=today()){
+    const s=newState();s.sample=true;
+    const rows=[[-0,'Maths','Algebra',60,4],[-1,'English','Grammar',45,4],[-1,'Maths','Geometry',60,4],[-2,'Social Science','History',45,3],[-3,'Science','Atoms',30,2],[-4,'Maths','Number systems',60,3],[-5,'Hindi','Vocabulary',30,4],[-6,'English','Reading',30,4],[-8,'Science','Motion',45,3],[-9,'Maths','Algebra',30,3],[-10,'English','Writing',45,3]];
+    s.sessions=rows.map(([offset,subject,topic,minutes,confidence],i)=>({id:'demo-'+i,date:shift(now,offset),subject,topic,minutes,confidence,created:rows.length-i}));
+    s.exams=[{id:'demo-exam-1',subject:'Science',date:shift(now,4),name:'Science revision test'},{id:'demo-exam-2',subject:'Maths',date:shift(now,9),name:'Maths unit test'}];
+    return s;
+  }
+  const api={today,validDate,shift,daysBetween,validateSession,sorted,range,sum,mean,fmt,stats,reminders,recommend,revisionLoops,awayDays,newState,demo};
+  if(typeof module!=='undefined')module.exports=api;else root.Sprint=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+
+</script>
+<script>
+// Browser storage. Validate the shape before using saved data.
+const StudyStorage = (() => {
+  const KEY='studysprint-v1';
+  function load(){
+    try{
+      const raw=localStorage.getItem(KEY);
+      if(!raw)return {state:Sprint.newState(),warning:''};
+      const s=JSON.parse(raw);
+      if(s.version!==1||!Array.isArray(s.subjects)||!s.subjects.length||!Array.isArray(s.sessions)||!Array.isArray(s.exams)||!Number.isFinite(s.goal)||s.goal<.5||s.goal>168)throw Error('Invalid saved data');
+      return {state:s,warning:''};
+    }catch(e){return {state:Sprint.newState(),warning:'Saved data could not be read. Changes may only last for this visit.'};}
+  }
+  function save(state){try{localStorage.setItem(KEY,JSON.stringify(state));return true;}catch(e){return false;}}
+  return {load,save};
+})();
+
+</script>
+<script>
+// UI controller: store state, render all derived values, handle forms.
+const $=id=>document.getElementById(id);
+const C=Sprint;
+const loaded=StudyStorage.load();
+let state=loaded.state, editId=null, examId=null, timerLog=false, noticeTimeout, showAllLoops=false;
+const colors=['#6557d1','#e29b4b','#42a58a','#a779cf','#5796d4','#d96e98','#487b8e'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const color=s=>colors[Math.max(0,state.subjects.indexOf(s))%colors.length];
+const dateLabel=(s,options={day:'numeric',month:'short'})=>new Date(s+'T00:00:00Z').toLocaleDateString(undefined,{...options,timeZone:'UTC'});
+const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+const empty=text=>'<div class="empty">'+esc(text)+'</div>';
+function notify(msg){clearTimeout(noticeTimeout);$('notice').textContent=msg;noticeTimeout=setTimeout(()=>$('notice').textContent='',6000);}
+function commit(msg){const saved=StudyStorage.save(state);render();notify(saved?msg:'Could not save in this browser. Changes will be lost after closing or refreshing.');}
+function options(select,all=false){
+  const selected=select.value;
+  select.innerHTML=(all?'<option value="">All subjects</option>':'')+state.subjects.map(s=>'<option value="'+esc(s)+'">'+esc(s)+'</option>').join('');
+  if([...select.options].some(x=>x.value===selected))select.value=selected;
+}
+const pageNames={dashboard:'Overview',history:'Study log',focus:'Focus timer',exams:'Exams',settings:'Settings'};
+function showPage(page){
+  if(!pageNames[page])page='dashboard';
+  document.querySelectorAll('.page').forEach(x=>x.hidden=x.id!==page);
+  document.querySelectorAll('[data-page]').forEach(x=>{x.classList.toggle('active',x.dataset.page===page);if(x.dataset.page===page)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current');});
+  $('pageTitle').textContent=pageNames[page];
+  if(location.hash!=='#'+page)location.hash=page;
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>showPage(b.dataset.page));
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>showPage(b.dataset.go));
+window.addEventListener('hashchange',()=>showPage(location.hash.slice(1)));
+function render(){
+  const s=C.stats(state);
+  $('todayLabel').textContent=dateLabel(s.now,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+  $('weekRange').textContent=dateLabel(s.start)+' – '+dateLabel(s.now);
+  $('demoBanner').hidden=state.sessions.length>0;
+  $('sampleStatus').hidden=!state.sample;
+  const weakest=s.weakest;
+  const cards=[['◷','Study time',C.fmt(s.total),s.weekly.length+' session'+(s.weekly.length===1?'':'s')+' logged'],['◎','Weekly goal',s.percent+'%',C.fmt(s.remaining)+' remaining'],['◇','Weakest subject',weakest?.name||'Not yet',weakest?'Lowest recorded: '+weakest.lowest+'/5 (all time)':'Log your confidence'],['↗','Study streak',s.streak+' day'+(s.streak===1?'':'s'),'Consecutive days']];
+  $('metrics').innerHTML=cards.map(([icon,label,value,sub])=>'<div class="metric"><span class="metric-icon" aria-hidden="true">'+icon+'</span><span class="label">'+label+'</span><strong>'+esc(value)+'</strong><small>'+esc(sub)+'</small></div>').join('');
+  $('goalProgress').innerHTML='<div class="goal-value">'+C.fmt(s.total)+' <small>/ '+C.fmt(s.target)+'</small></div><div class="progress" role="progressbar" aria-label="Weekly goal progress" aria-valuenow="'+Math.min(100,s.percent)+'" aria-valuemin="0" aria-valuemax="100"><span style="width:'+Math.min(100,s.percent)+'%"></span></div><div class="goal-foot"><span>'+s.percent+'% of target</span><strong class="'+(s.remaining?'':'good')+'">'+(s.remaining?C.fmt(s.remaining)+' to go':'Goal reached!')+'</strong></div>';
+  const maxDay=Math.max(1,...s.daily.map(x=>x.minutes));
+  $('activity').innerHTML='<div class="daily">'+s.daily.map(x=>'<div class="day" title="'+dateLabel(x.date)+': '+C.fmt(x.minutes)+'"><b>'+x.minutes+'m</b><div class="day-track"><span style="height:'+x.minutes/maxDay*100+'%"></span></div><span>'+dateLabel(x.date,{weekday:'short'})+'</span></div>').join('')+'</div>';
+  const maxSubject=Math.max(1,...s.subjects.map(x=>x.minutes));
+  $('subjectChart').innerHTML=s.subjects.map(x=>'<div class="chart-row"><span>'+esc(x.name)+'</span><div class="bar-track"><span style="width:'+x.minutes/maxSubject*100+'%;background:'+color(x.name)+'"></span></div><span class="bar-value">'+C.fmt(x.minutes)+'</span></div>').join('');
+  $('alerts').innerHTML=C.reminders(s).map(a=>'<div class="alert '+(a.kind==='warn'?'':a.kind)+'">'+esc(a.text)+'</div>').join('');
+  $('trends').innerHTML=s.subjects.filter(x=>x.average!==null||x.previous!==null).map(x=>{
+    const diff=x.average!==null&&x.previous!==null?x.average-x.previous:null;
+    const display=diff===null?'No comparison':(diff>0?'+':'')+diff.toFixed(1)+' pts';
+    return '<div class="trend-row"><div><strong>'+esc(x.name)+'</strong><small>Previous: '+(x.previous===null?'—':x.previous.toFixed(1)+'/5')+' · Current: '+(x.average===null?'—':x.average.toFixed(1)+'/5')+'</small></div><span class="'+(diff>0?'good':'muted')+'">'+display+'</span></div>';
+  }).join('')||empty('Log sessions to see how your confidence changes.');
+  renderCoach();renderRevisionLoops();
+  $('recent').innerHTML=rows(C.sorted(state.sessions).slice(0,4));
+  options($('filterSubject'),true);options($('timerSubject'));options($('sessionForm').elements.subject);options($('examForm').elements.subject);
+  $('goalInput').value=state.goal;
+  $('subjectList').innerHTML=state.subjects.map(x=>'<span class="subject-pill">'+esc(x)+'</span>').join('');
+  renderHistory();renderExams();
+}
+function prepareFocus(subject,topic,minutes){
+  if(timer.mode!=='idle'){showPage('focus');notify('Reset or finish your current timer first.');return;}
+  $('timerSubject').value=subject;$('timerTopic').value=topic||'';$('timerMinutes').value=minutes;resetTimer();showPage('focus');
+}
+function renderCoach(){
+  const plan=C.recommend(state,C.stats(state),Number($('coachMinutes').value));
+  $('coachPlan').innerHTML=plan?'<div class="recommend"><h3>Prioritise '+esc(plan.subject)+'</h3>'+(plan.topic?'<p class="coach-topic">Topic: '+esc(plan.topic)+'</p>':'')+'<p>'+esc(plan.reasons)+'</p>'+plan.tasks.map(([task,m])=>'<div class="plan-row"><span>'+task+'</span><strong>'+m+' min</strong></div>').join('')+'<button class="secondary" id="coachFocus">Prepare this focus session →</button></div>':empty('Add a subject first.');
+  if(plan)$('coachFocus').onclick=()=>prepareFocus(plan.subject,plan.topic,Number($('coachMinutes').value));
+}
+function renderRevisionLoops(){
+  const loops=C.revisionLoops(state),due=loops.filter(l=>l.due).length,improved=loops.filter(l=>l.change>0).length;
+  $('loopSummary').innerHTML='<div class="loop-stat"><b>'+due+'</b><small>Due for review</small></div><div class="loop-stat"><b>'+improved+'</b><small>Confidence improved</small></div>';
+  $('revisionLoops').innerHTML=loops.length?(showAllLoops?loops:loops.slice(0,4)).map(l=>{
+    const status=l.due?(l.overdue?l.overdue+'d overdue':'Due today'):'Review '+dateLabel(l.next);
+    const progress=l.previous===null?'Confidence '+l.confidence+'/5':'Confidence '+l.previous+' → '+l.confidence+'/5'+(l.change>0?' · improved':l.change<0?' · needs practice':' · steady');
+    return '<div class="loop-row"><div class="loop-top"><div class="loop-topic">'+esc(l.topic)+'<small>'+esc(l.subject)+'</small></div><span class="loop-status '+(l.due?'due':'')+'">'+esc(status)+'</span></div><div class="loop-foot"><span>'+esc(progress)+'</span><button class="secondary" data-revise="'+esc(l.id)+'">Review · 15 min</button><button class="link" data-revision-log="'+esc(l.id)+'">Log review</button></div></div>';
+   }).join('')+(loops.length>4?'<button class="link" id="toggleLoops">'+(showAllLoops?'Show fewer topics':'View all '+loops.length+' topics →')+'</button>':''):empty('Log a named topic to create your first confidence checkpoint.');
+  if($('toggleLoops'))$('toggleLoops').onclick=()=>{showAllLoops=!showAllLoops;renderRevisionLoops();};
+}
+$('coachMinutes').onchange=renderCoach;
+function rows(sessions){
+  if(!sessions.length)return empty('No sessions match. Log a session to get started.');
+  return sessions.map(x=>'<div class="session-row"><div><strong><span class="subject-dot" style="background:'+color(x.subject)+'"></span>'+esc(x.subject)+'</strong><small>'+esc(x.topic||'General study')+'</small></div><span class="session-date">'+dateLabel(x.date,{day:'numeric',month:'short',year:'numeric'})+'</span><span>'+x.minutes+' min</span><span class="confidence" title="Confidence">'+x.confidence+'/5</span><div class="row-actions"><button class="secondary" data-edit="'+esc(x.id)+'" aria-label="Edit '+esc(x.subject)+' session">Edit</button><button class="danger" data-delete="'+esc(x.id)+'" aria-label="Delete '+esc(x.subject)+' session">Delete</button></div></div>').join('');
+}
+function renderHistory(){
+  const subject=$('filterSubject').value,query=$('search').value.trim().toLowerCase(),from=$('fromDate').value,to=$('toDate').value;
+  if(from&&to&&from>to){$('filterStatus').textContent='Start date must be on or before the end date.';$('historyList').innerHTML=empty('Adjust your date range.');return;}
+  const matches=C.sorted(state.sessions).filter(x=>(!subject||x.subject===subject)&&(!query||(x.subject+' '+(x.topic||'')).toLowerCase().includes(query))&&(!from||x.date>=from)&&(!to||x.date<=to));
+  $('filterStatus').textContent=matches.length+' of '+state.sessions.length+' sessions · '+C.fmt(C.sum(matches));
+  $('historyList').innerHTML=rows(matches);
+}
+['search','filterSubject','fromDate','toDate'].forEach(id=>$(id).addEventListener('input',renderHistory));
+$('clearFilters').onclick=()=>{['search','filterSubject','fromDate','toDate'].forEach(id=>$(id).value='');renderHistory();};
+function openSession(record=null,prefill=null){
+  editId=record?.id||null;timerLog=!!prefill?.fromTimer;
+  const f=$('sessionForm');f.reset();options(f.elements.subject);
+  $('sessionHeading').textContent=record?'Edit study session':'Log a study session';
+  $('sessionError').textContent='';
+  f.elements.date.max=C.today();f.elements.date.min='1900-01-01';f.elements.date.value=record?.date||C.today();
+  f.elements.subject.value=record?.subject||prefill?.subject||state.subjects[0];
+  f.elements.topic.value=record?.topic||prefill?.topic||'';
+  f.elements.minutes.value=record?.minutes||prefill?.minutes||'';
+  if(record)f.elements.confidence.value=String(record.confidence);
+  updateRatingMeaning();
+  $('sessionDialog').showModal();
+}
+function updateRatingMeaning(){const val=Number($('sessionForm').elements.confidence.value);$('ratingMeaning').textContent=['Choose a confidence level from 1–5.','I barely understand the topic.','I need considerable revision.','I understand the basics but need practice.','I understand the topic well.','I feel very confident about the topic.'][val];}
+$('rating').addEventListener('change',updateRatingMeaning);
+$('addSession').onclick=()=>openSession();
+document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>openSession());
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
+$('sessionForm').onsubmit=e=>{
+  e.preventDefault();const f=e.currentTarget.elements;
+  const existing=state.sessions.find(x=>x.id===editId);
+  const x={id:editId||uid(),date:f.date.value,subject:f.subject.value,topic:f.topic.value.trim(),minutes:Number(f.minutes.value),confidence:Number(f.confidence.value),created:existing?.created||Date.now()};
+  const error=C.validateSession(x,state.subjects);if(error){$('sessionError').textContent=error;return;}
+  if(editId)state.sessions=state.sessions.map(old=>old.id===editId?x:old);else state.sessions.push(x);
+  $('sessionDialog').close();if(timerLog)resetTimer();
+  commit(editId?'Session updated.':'Session saved.');
+};
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.revise||b.dataset.revisionLog){
+    const l=C.revisionLoops(state).find(x=>x.id===(b.dataset.revise||b.dataset.revisionLog));
+    if(l){if(b.dataset.revise)prepareFocus(l.subject,l.topic,15);else openSession(null,{subject:l.subject,topic:l.topic});}
+  }
+  if(b.dataset.edit)openSession(state.sessions.find(x=>x.id===b.dataset.edit));
+  if(b.dataset.delete&&confirm('Delete this study session?')){state.sessions=state.sessions.filter(x=>x.id!==b.dataset.delete);commit('Session deleted.');}
+  if(b.dataset.examEdit)openExam(state.exams.find(x=>x.id===b.dataset.examEdit));
+  if(b.dataset.examDelete&&confirm('Delete this exam?')){state.exams=state.exams.filter(x=>x.id!==b.dataset.examDelete);commit('Exam deleted.');}
+});
+$('editGoal').onclick=()=>{showPage('settings');$('goalInput').focus();};
+$('goalForm').onsubmit=e=>{e.preventDefault();const value=Number($('goalInput').value);if(!Number.isFinite(value)||value<.5||value>168||value*2%1!==0){notify('Enter a goal from 0.5 to 168 hours in half-hour increments.');return;}state.goal=value;commit('Weekly goal saved.');};
+$('subjectForm').onsubmit=e=>{e.preventDefault();const name=$('newSubject').value.trim();if(!name||name.length>40||state.subjects.some(s=>s.toLowerCase()===name.toLowerCase())){notify('Enter a unique subject name (1–40 characters).');return;}state.subjects.push(name);$('newSubject').value='';commit('Subject added.');};
+function loadDemo(){if((state.sessions.length||state.exams.length||state.subjects.length!==5||state.goal!==10)&&!confirm('Replace your current data with fictional sample data?'))return;state=C.demo();resetTimer();commit('Fictional demo data loaded.');showPage('dashboard');}
+$('loadDemo').onclick=loadDemo;$('settingsDemo').onclick=loadDemo;
+$('exitSample').onclick=()=>{if(confirm('Remove the sample data and start fresh? This also removes any changes you made to the demo.')){state=C.newState();resetTimer();commit('Ready for your own study sessions.');showPage('dashboard');}};
+$('clearAll').onclick=()=>{if(confirm('Reset all sessions, exams, subjects and settings? This cannot be undone.')){state=C.newState();resetTimer();if(typeof resetPresence==='function')resetPresence();commit('All data reset.');showPage('dashboard');}};
+function openExam(record=null){examId=record?.id||null;const f=$('examForm');f.reset();options(f.elements.subject);$('examHeading').textContent=record?'Edit exam':'Add exam';$('examError').textContent='';f.elements.date.min=record?.date<C.today()?record.date:C.today();f.elements.date.value=record?.date||C.today();f.elements.subject.value=record?.subject||state.subjects[0];f.elements.name.value=record?.name||'';$('examDialog').showModal();}
+$('addExam').onclick=()=>openExam();
+$('examForm').onsubmit=e=>{e.preventDefault();const f=e.currentTarget.elements;const old=state.exams.find(x=>x.id===examId);
+  if(!C.validDate(f.date.value)||(f.date.value<C.today()&&f.date.value!==old?.date)||!state.subjects.includes(f.subject.value)){$('examError').textContent='Choose a valid exam date and subject.';return;}
+  const x={id:examId||uid(),subject:f.subject.value,date:f.date.value,name:f.name.value.trim()};if(examId)state.exams=state.exams.map(y=>y.id===examId?x:y);else state.exams.push(x);$('examDialog').close();commit('Exam saved.');};
+function renderExams(){const now=C.today();$('examList').innerHTML=[...state.exams].sort((a,b)=>a.date.localeCompare(b.date)).map(x=>{const d=C.daysBetween(now,x.date);return '<div class="exam-row"><div class="grow"><strong>'+esc(x.subject)+'</strong><small>'+esc(x.name||'Exam')+' · '+dateLabel(x.date,{day:'numeric',month:'short',year:'numeric'})+'</small></div><span class="tag">'+(d===0?'Today':d<0?'Past exam':d+' day'+(d===1?'':'s')+' left')+'</span><div class="row-actions"><button class="secondary" data-exam-edit="'+esc(x.id)+'">Edit</button><button class="danger" data-exam-delete="'+esc(x.id)+'">Delete</button></div></div>';}).join('')||empty('No exams added yet. Add one to help the coach prioritise your revision.');}
+// Timer keeps a deadline instead of subtracting a second per interval.
+let timer={mode:'idle',duration:1500,remaining:1500,deadline:0,subject:'',topic:''};
+function timerDuration(){const n=Number($('timerMinutes').value);return Number.isInteger(n)&&n>=1&&n<=180?n*60:null;}
+function resetTimer(){const duration=timerDuration()||1500;timer={mode:'idle',duration,remaining:duration,deadline:0,subject:'',topic:''};renderTimer();}
+function renderTimer(){
+  if(timer.mode==='running'){timer.remaining=Math.max(0,Math.ceil((timer.deadline-Date.now())/1000));if(timer.remaining===0)timer.mode='complete';}
+  const m=Math.floor(timer.remaining/60),sec=timer.remaining%60;
+  $('timerDisplay').textContent=String(m).padStart(2,'0')+':'+String(sec).padStart(2,'0');
+  $('timerRing').style.setProperty('--angle',((1-timer.remaining/timer.duration)*100)+'%');
+  $('timerStatus').textContent={idle:'Ready to focus',running:'Focus in progress',paused:'Paused',complete:'Session complete!'}[timer.mode];
+  $('startTimer').textContent={idle:'Start',running:'Pause',paused:'Resume',complete:'Finished'}[timer.mode];
+  $('startTimer').disabled=timer.mode==='complete';$('logTimer').hidden=timer.mode!=='complete';
+  $('timerMinutes').disabled=$('timerSubject').disabled=$('timerTopic').disabled=timer.mode!=='idle';
+  document.querySelectorAll('[data-preset]').forEach(b=>b.disabled=timer.mode!=='idle');
+}
+$('startTimer').onclick=()=>{
+  if(timer.mode==='idle'){const duration=timerDuration();if(!duration){notify('Choose whole minutes between 1 and 180.');return;}timer={mode:'running',duration,remaining:duration,deadline:Date.now()+duration*1000,subject:$('timerSubject').value,topic:$('timerTopic').value.trim()};}
+  else if(timer.mode==='running'){renderTimer();if(timer.mode==='running')timer.mode='paused';}
+  else if(timer.mode==='paused'){timer.deadline=Date.now()+timer.remaining*1000;timer.mode='running';}
+  renderTimer();
+};
+$('resetTimer').onclick=resetTimer;
+$('timerMinutes').oninput=()=>{if(timerDuration())resetTimer();};
+document.querySelectorAll('[data-preset]').forEach(b=>b.onclick=()=>{$('timerMinutes').value=b.dataset.preset;resetTimer();});
+$('logTimer').onclick=()=>openSession(null,{subject:timer.subject,topic:timer.topic,minutes:timer.duration/60,fromTimer:true});
+setInterval(renderTimer,250);
+// Recalculate when the calendar date rolls over or another tab saves.
+let lastDate=C.today();setInterval(()=>{if(C.today()!==lastDate){lastDate=C.today();render();}},15000);
+window.addEventListener('storage',event=>{if(event.key==='studysprint-v1'){state=StudyStorage.load().state;render();}});
+render();renderTimer();showPage(location.hash.slice(1));if(loaded.warning)notify(loaded.warning);
+
+</script>
+<script>
+// Returning-student alert. Separate metadata key prevents interference with study records.
+const Presence=(()=>{
+  const KEY='studysprint-presence-v1';
+  function read(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch{return {};}}
+  function write(patch){try{localStorage.setItem(KEY,JSON.stringify({...read(),...patch}));}catch{/* browser may block storage */}}
+  return {read,write,clear:()=>{try{localStorage.removeItem(KEY);}catch{} }};
+})();
+let presenceActive=false, chimeContext=null;
+function recordPresence(){Presence.write({lastSeen:Date.now()});}
+function playChime(userGesture=false){
+  // A short, original two-note chime; no audio downloads. Browser autoplay rules apply.
+  try{
+    const AudioEngine=window.AudioContext||window.webkitAudioContext;
+    if(!AudioEngine)return false;
+    chimeContext=chimeContext||new AudioEngine();
+    const play=()=>{
+      if(chimeContext.state!=='running')return;
+      const start=chimeContext.currentTime;
+      [523.25,659.25].forEach((hz,i)=>{
+        const osc=chimeContext.createOscillator(),gain=chimeContext.createGain(),at=start+i*.19;
+        osc.type='sine';osc.frequency.value=hz;
+        gain.gain.setValueAtTime(.0001,at);gain.gain.exponentialRampToValueAtTime(.12,at+.025);gain.gain.exponentialRampToValueAtTime(.0001,at+.22);
+        osc.connect(gain);gain.connect(chimeContext.destination);osc.start(at);osc.stop(at+.23);
+      });
+    };
+    if(chimeContext.state==='running'){play();return true;}
+    if(userGesture){chimeContext.resume().then(play).catch(()=>notify('Sound unavailable in this browser.'));return true;}
+    return false;
+  }catch{return false;}
+}
+function showReturn(days,preview=false){
+  $('returnTitle').textContent=preview?'Preview: welcome back!':'Welcome back!';
+  $('returnMessage').textContent='You’ve been away for '+days+' days. No need to catch up all at once — let’s choose one manageable revision session.';
+  $('returnBanner').hidden=false;
+  if(!preview&&Presence.read().sound===true)playChime();
+}
+function becomeActive(){
+  if(presenceActive||document.visibilityState!=='visible')return;
+  const days=C.awayDays(Presence.read().lastSeen);
+  if(days>=2)showReturn(days);
+  presenceActive=true;recordPresence();
+}
+function becomeInactive(){
+  if(presenceActive){recordPresence();presenceActive=false;}
+}
+function resetPresence(){
+  Presence.clear();recordPresence();$('soundEnabled').checked=false;$('returnBanner').hidden=true;
+}
+$('soundEnabled').checked=Presence.read().sound===true;
+$('soundEnabled').onchange=()=>{
+  Presence.write({sound:$('soundEnabled').checked});
+  if($('soundEnabled').checked&&!playChime(true))notify('Sound unavailable; visual alerts still work.');
+};
+$('testSound').onclick=$('returnSound').onclick=()=>{if(!playChime(true))notify('Sound unavailable; visual alerts still work.');};
+$('dismissReturn').onclick=()=>{$('returnBanner').hidden=true;};
+$('resumeStudy').onclick=()=>{$('returnBanner').hidden=true;showPage('dashboard');$('coachMinutes').value='15';renderCoach();document.querySelector('.coach').scrollIntoView({block:'start',behavior:'smooth'});};
+$('demoReturn').onclick=()=>{showReturn(3,true);showPage('dashboard');};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')becomeActive();else becomeInactive();});
+window.addEventListener('focus',becomeActive);
+window.addEventListener('blur',becomeInactive);
+window.addEventListener('pagehide',becomeInactive);
+window.addEventListener('pageshow',becomeActive);
+setInterval(()=>{if(presenceActive&&document.visibilityState==='visible')recordPresence();},15000);
+becomeActive();
+
+</script>
+</body></html>
