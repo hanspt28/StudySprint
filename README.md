@@ -109,7 +109,7 @@ The application is intentionally lightweight and self-contained.
 |---|---|
 | HTML5 | Structure, forms and navigation |
 | CSS3 | Responsive design, progress bars and charts |
-| Vanilla JavaScript | Validation, calculations, alerts, timer, coach and other interactions |
+| JavaScript | Validation, calculations, alerts, timer, coach and other interactions |
 | Browser LocalStorage | Persistent study logs, goals, exams, custom subjects and preferences |
 | Web Audio API | Optional, locally generated reminder chime |
 | GitHub Pages | Free static web hosting |
