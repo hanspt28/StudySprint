@@ -1,8 +1,8 @@
-# StudySprint — Smart Study Planner
+# StudySprint - Smart Study Planner
 
 **Study smarter, not just longer.**
 
-IAIB 2026 · Ignite Buildathon · BUILD — Education
+IAIB 2026 · Ignite Buildathon · BUILD - Education
 
 **[Open the live application](https://hanspt28.github.io/StudySprint/)** · **[GitHub repository](https://github.com/hanspt28/StudySprint)**
 
@@ -32,7 +32,7 @@ Students often know how much they studied but struggle to decide what to study n
 - **Study streak:** Counts consecutive days with recorded study sessions.
 - **Smart Study Coach:** An explainable, rule-based recommendation system that suggests a subject, topic and study plan using the student's own dashboard data.
 
-### Signature feature — Revision Loop
+### Signature feature - Revision Loop
 
 StudySprint goes beyond recording study time. It helps students decide when to revisit individual topics and see whether their self-reported confidence has improved.
 
@@ -142,21 +142,21 @@ No dependency installation or build step is required. A local HTTP server or the
 
 ## Testing
 
-During development, 11 automated tests of the embedded application logic passed, covering date validation, rolling weekly totals, weakest subject, goal progress, inactivity reminders, streaks, coach recommendations, return-alert timing and Revision Loop. Earlier storage mock tests also passed.
+StudySprint was manually tested on desktop and mobile browsers, including incognito mode, to verify its functionality, responsiveness and usability.
 
-The hosted application has been opened on a phone. Complete functional and persistence checks should also be performed on a laptop, a small phone screen and an incognito/private browser window.
+The following features were successfully tested:
 
-Suggested checks:
+- Adding, editing and deleting study sessions.
+- Input validation and data persistence after page refresh.
+- Search and filtering of study records.
+- Dashboard calculations, charts and weekly goal progress.
+- Dynamic study alerts and inactivity reminders.
+- Focus timer, exam countdown and study streak.
+- Smart Study Coach and Revision Loop.
+- Custom subject creation.
+- Public application accessibility without login.
 
-- Add a valid session and refresh the page.
-- Reject zero, negative, fractional or invalid study minutes and invalid dates.
-- Edit or delete a session and verify totals and charts update.
-- Filter records by subject and date, and search by topic.
-- Add a recent session to a neglected subject and confirm the alert changes.
-- Modify the weekly goal and verify progress and remaining hours.
-- Use the focus timer, exam countdown, custom subjects and Revision Loop.
-- Check the return reminder preview and optional chime in Settings.
-- Open the public link in incognito mode without signing in.
+All tested features worked as expected on both desktop and mobile devices.
 
 ## AI tools and other tool disclosures
 
@@ -165,7 +165,6 @@ Suggested checks:
 | OpenAI ChatGPT | AI-assisted product planning, UI design, HTML/CSS/JavaScript generation and refinement, automated test creation, and README preparation. |
 | VS Code | Intended local development and code editing environment. |
 | Node.js | Automated JavaScript logic and simulated storage tests during development. |
-| Playwright | Browser test script prepared during development; full automated browser execution was unavailable in the authoring environment. |
 | Python | Development-time packaging and preparation of the single HTML file. Not a runtime dependency. |
 | GitHub and GitHub Pages | Public source repository and live website deployment. |
 | Web browser | Running and reviewing the application on desktop and mobile devices. |
